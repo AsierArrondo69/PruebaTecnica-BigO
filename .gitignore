@@ -1,9 +1,119 @@
-﻿################################################################################
-# Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
-################################################################################
+﻿############################
+#   Visual Studio / .NET   #
+############################
 
-/.vs
-/MaxOccupancy/obj
-/TestProjectFuertafit/obj
-/MaxOccupancy/bin/Debug/net10.0
-/TestProjectFuertafit/bin/Debug/net10.0
+# Caché de Visual Studio
+.vs/
+
+# Binarios y artefactos de compilación
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# Archivos de usuario de Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuración de Rider / VSCode
+.idea/
+.vscode/
+
+############################
+#   Publicación / Deploy   #
+############################
+
+# Archivos de Publish
+*.pubxml
+*.pubxml.user
+
+# Archivos generados por dotnet publish
+app.publish/
+
+############################
+#   NuGet                  #
+############################
+
+# Paquetes restaurables
+packages/
+*.nupkg
+*.snupkg
+
+# Cache de NuGet
+.nuget/
+
+############################
+#   Logs / Temporales      #
+############################
+
+*.log
+*.tmp
+*.temp
+*.bak
+
+############################
+#   IIS Express            #
+############################
+
+iisexpress/
+*.db
+
+############################
+#   Azure / Secrets        #
+############################
+
+# Azure Functions local settings
+.local.settings.json
+
+# Secretos locales
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+############################
+#   Test / Cobertura       #
+############################
+
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+############################
+#   Frontend (Blazor WASM,
+#   React, Angular, etc.)  #
+############################
+
+node_modules/
+dist/
+wwwroot/dist/
+wwwroot/node_modules/
+
+############################
+#   Docker                 #
+############################
+
+*.pid
+
+############################
+#   Sistema Operativo      #
+############################
+
+Thumbs.db
+.DS_Store
+
+############################
+#   Otros                  #
+############################
+
+# Archivos de bloqueo
+*.lock.json
+
+# Archivos de herramientas
+*.cache
+*.db
+
+# Archivos de configuración locales
+*.local.json
