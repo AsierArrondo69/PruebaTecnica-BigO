@@ -23,3 +23,6 @@ Short explanation video (2–3 minutes), hosted on GitHub:
   Fuertafit Explanation Video
 </a>
 
+## Video
+Short explanation video (2–3 minutes), hosted on GitHub:  
+[Fuertafit Explanation Video](https://github.com/AsierArrondo69/fuertafit/blob/main/Fuertafit%20\(Explicacion\).mp4?raw=1)
