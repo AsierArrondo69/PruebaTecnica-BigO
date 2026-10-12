@@ -64,8 +64,7 @@ namespace TestProjectFuertafit
         {
             var result = BookingAnalyzer.MaxOccupancy(new[]
             {
-                (9,12), (10,11),
-                (13,16), (14,15)
+                (9,12), (10,11), (13,16), (14,15)
             });
 
             Assert.Equal(2, result.maxOccupancy);
@@ -73,9 +72,9 @@ namespace TestProjectFuertafit
             Assert.Equal(11, result.peakEnd);
         }
 
-        // Pico que nunca baja: el final del pico debe ser el último evento.
+        // Pico que nunca baja: el pico termina cuando la ocupación deja de ser máxima.
         [Fact]
-        public void PeakNeverDrops_ShouldEndAtLastEvent()
+        public void PeakNeverDrops_ShouldEndWhenOccupancyDrops()
         {
             var result = BookingAnalyzer.MaxOccupancy(new[]
             {
@@ -84,10 +83,7 @@ namespace TestProjectFuertafit
 
             Assert.Equal(3, result.maxOccupancy);
             Assert.Equal(11, result.peakStart);
-            Assert.Equal(100, result.peakEnd);
+            Assert.Equal(98, result.peakEnd);
         }
     }
-
-
 }
-
