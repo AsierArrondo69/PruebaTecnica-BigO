@@ -2,6 +2,9 @@
 
 Calculate the maximum simultaneous occupancy and the time window where it occurs from a list of bookings.
 
+## About this project
+This project is a programming exercise designed to evaluate Big O analysis. It explores the time and space complexity of finding the maximum simultaneous occupancy from a list of bookings.
+
 **Language:** C# (.NET)  
 **Test framework:** xUnit
 
